@@ -55,3 +55,4 @@ Covers gauge scaling, the page render, a simulated GUI run, HTML export, the
 
 Also added: a best-server lookup, error handling for failed tests, a readable
 number suffix, and a dial that grows when the speed is above the range.
+## Powered By Zetaking125
